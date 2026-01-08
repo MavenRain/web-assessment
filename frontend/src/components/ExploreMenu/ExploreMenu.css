@@ -55,6 +55,19 @@
     padding: 2px;
 }
 
+.zoom-container {
+  overflow: hidden;
+}
+
+.zoom-hover {
+  width: 100%;
+  transition: transform 0.3s ease-in-out;
+}
+
+.zoom-hover:hover {
+  transform: scale(1.25);
+}
+
 @media (max-width:1050px){
     .explore-menu-text{
         max-width: 100%;
